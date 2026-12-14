@@ -1,0 +1,346 @@
+<!doctype html>
+<html>
+<head>
+	<meta charset="UTF-8">
+	<title> Resume </title>
+	<link rel="icon" type="image/x-icon" href="./faveicon.png">
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	
+	<style>
+		@font-face { src: url('./montserrat-vf.ttf'); font-family: title; }
+		@font-face { src: url('./jost-vf.ttf'); font-family: main; }
+		
+		* { box-sizing: border-box; } body { margin: 0; } img { display: block; max-width: 100%; } [hidden] { display: none; }
+		html { font: 14px/1.375 main, system-ui; @media(width >= 700px) { font-size: 15px; }}
+		body { display: block; width: 720px; max-width: 100%; padding: 30px; margin: auto; }
+		logo-img img { width: 50px; border-radius: 20px; }
+		j { display: inline-block; width: 1.25em; }
+		h3 { text-align: center; font-weight: 900; font-family: title; letter-spacing: -.025em; @media(width >= 700px) {font-size: 37px;} }
+		item { display: flex; gap: 30px; margin-top: 30px; --color: 0,40,80; color: color-mix(in srgb, rgb(var(--color)), #000 65%); }
+		item-number { display: block; @media(width >= 700px) {font-size: 40px;}}
+		item-number i { color: rgb(0,0,0,0.35); }
+		item-content { display: flex; flex-direction: column; gap: 10px; flex: 1 1 0; align-self: center;}
+		item-title { display: block; font-size: 17px; font-weight: 900; font-family: title; letter-spacing: -.025em; @media(width >= 700px) {font-size: 25px;}}
+		item-comment { display: block; opacity: 0.8; }
+		item.bordered { padding: 25px 30px;  border-radius: 20px; border: 2px solid rgb(var(--color), 0.5); background: rgb(var(--color), 0.1); box-shadow: 0 5px 10px rgb(0,40,80,0.2); }
+		item.red1 { --color: 100,0,100; }
+		item.red2 { --color: 150,150,0; }
+		item.green { --color: 0,180,30; }
+	</style>
+	
+	<script>
+	</script>
+</head>
+<body>
+	<content class="content">
+		<main class="segment">
+		
+			<logo-img> <img src="./producer.jpg"/> </logo-img>
+			<center class="title"> Алексей Сергеевич Томаш </center>
+			
+			<center class="title-h1"> 
+				Холистический продюсер образовательного опыта
+			</center>
+
+			<br><br><br><br>
+			<h3> ✨ Мои ценности: </h3>
+			<item class="bordered green">
+				<item-number> <i> 1 </i> <j> 💫 </j> </item-number>
+				<item-content>
+					<item-title> Развитие потенциала личности </item-title>
+					<item-comment>
+						Учеба подстраивается под людей - а не наоборот.
+					</item-comment>
+				</item-content>
+			</item>
+			<item class="bordered green">
+				<item-number> <i> 2 </i> <j> ✨ </j> </item-number>
+				<item-content>
+					<item-title> Эмпатия и общение </item-title>
+					<item-comment>
+						 Студентам должно быть весело! 
+					</item-comment>
+				</item-content>
+			</item>
+			<item class="bordered green">
+				<item-number> <i> 3 </i> <j> 🌳 </j> </item-number>
+				<item-content>
+					<item-title> Качество жизни важнее оценок </item-title>
+					<item-comment>
+						Учёба должна усиливать жизнь, а не заменять её сном и выгоранием.
+					</item-comment>
+				</item-content>
+			</item>
+			<item class="bordered green">
+				<item-number> <i> 4 </i> <j> ⚡ </j> </item-number>
+				<item-content>
+					<item-title> Польза здесь и сейчас </item-title>
+					<item-comment>
+						 Никаких сказок "Вырастишь - поймёшь".
+					</item-comment>
+				</item-content>
+			</item>
+			
+			
+			<br><br><br><br>
+			<h3> 🏛️ Проблемы вузов и школ: </h3>
+			
+			<item class="bordered red1">
+				<item-number> <i> 1 </i> <j> 🚧 </j> </item-number>
+				<item-content>
+					<item-title> Отсутствие диалога со студентом </item-title>
+					<item-comment>
+						 Ни у учителей, ни у дирекции:
+						 нет эмпатии, нет умения вести диалог со студентами.
+					</item-comment>
+				</item-content>
+			</item>
+						
+			<item class="bordered red1">
+				<item-number> <i> 2 </i> <j> ❄️ </j> </item-number>
+				<item-content>
+					<item-title> Игнорирование личного интереса </item-title>
+					<item-comment>
+						Никого не интересует - <b>Чего хотят студенты?</b>
+						Без интереса -  мозг включает режим «сдал и забыл».
+					</item-comment>
+				</item-content>
+			</item>
+
+			<item class="bordered red1">
+				<item-number> <i> 3 </i> <j> 📄 </j> </item-number>
+				<item-content>
+					<item-title> Академический пузырь </item-title>
+					<item-comment>
+						Неконтакт с реальным миром - дают абстрактную информацию, которая не применима на практике.
+						Игнорируют проблему <b>реального трудоустройства</b>.
+					</item-comment>
+				</item-content>
+			</item>
+
+			<item class="bordered red1">
+				<item-number> <i> 4 </i> <j> 👑 </j> </item-number>
+				<item-content>
+					<item-title> Погоня за статусом </item-title>
+					<item-comment>
+						Делают "как у всех", вместо того чтобы делать правильно
+					</item-comment>
+				</item-content>
+			</item>
+			
+			<item class="bordered" hidden>
+				<item-number>1.</item-number>
+				<item-content>
+					<item-title> <j> 🤖 </j> Зазубривание вместо понимания </item-title>
+					<item-comment>
+						Система оценивает умение сдать тест или билет, а не реальный навык.
+					</item-comment>
+				</item-content>
+			</item>
+
+			<br><br><br><br>
+			<h3> 🙁 На что жалуются студенты? </h3>
+			
+			<item class="bordered red2">
+				<item-number> <i> 1 </i> <j> 🌪️ </j> </item-number>
+				<item-content>
+					<item-title> Нестабильное будущее </item-title>
+					<item-comment>
+						Цитата: Учусь в московском вузе на бюджете и с ужасом думаю, что вот, еще полтора года - и у меня не будет крыши над головой
+					</item-comment>
+				</item-content>
+			</item>
+			
+			<item class="bordered red2">
+				<item-number> <i> 2 </i> <j> 🔀 </j> </item-number>
+				<item-content>
+					<item-title> Расхождение с интересами </item-title>
+					<item-comment>
+						Цитата: ... осознала, что занимаюсь в унике вообще не тем, чем хотелось бы))) как итог - хожу на пары редко, за что огребаю на сессии
+					</item-comment>
+				</item-content>
+			</item>
+			
+			<item class="bordered red2">
+				<item-number> <i> 3 </i> <j> 🧱 </j> </item-number>
+				<item-content>
+					<item-title> Излишняя нагрузка </item-title>
+					<item-comment>
+						Цитата: В НГУ есть много чем заняться, но из-за нагрузки — тупо нет времени... Лучшее времяпрепровождение для меня был сон, честно. Кто-то начинает пить, курить, пытаясь тем самым снять стресс, так как реально отвлечься времени нет, я лично спала, чтоб хоть как-то восстановиться и физически, и морально
+					</item-comment>
+				</item-content>
+			</item>
+			
+			<br><br><br><br>
+			<h3> 💡 Мой метод: </h3>
+			
+			<item class="bordered green">
+				<item-number> <i> 1 </i> <j> 💫 </j> </item-number>
+				<item-content>
+					<item-title> Диалог со студентами </item-title>
+					<item-comment>
+						Создаю курсы исходя из общения со студентами, исходя из их реального интереса.
+						Строю занятия так, чтобы студенты могли лучше понять свою область.
+					</item-comment>
+				</item-content>
+			</item>
+			
+			<item class="bordered green">
+				<item-number> <i> 2 </i> <j> 🌍 </j> </item-number>
+				<item-content>
+					<item-title> Контакт с реальным миром </item-title>
+					<item-comment>
+						Исследую рынок на данный момент времени. Сообщаю о ситуации студентам.
+						Вместе решаем - что изучать чтобы <b>зарабатывать делая любимое дело.</b>
+					</item-comment>
+				</item-content>
+			</item>
+			
+			<item class="bordered green">
+				<item-number> <i> 3 </i> <j> 🧩 </j> </item-number>
+				<item-content>
+					<item-title> Адаптивные курсы </item-title>
+					<item-comment>
+						Создаю курсы исходя из реалий рынка и пожеланий студентов.
+					</item-comment>
+				</item-content>
+			</item>
+			
+			
+			<item class="bordered green">
+				<item-number> <i> 4 </i> <j> 🏙️ </j> </item-number>
+				<item-content>
+					<item-title> Холистический подход </item-title>
+					<item-comment>
+						Холистический подход означает - всё связано со всем.
+						При обучении - не впадаем в иллюзию изоляции от окружающих мира, а учитываем его.
+
+					</item-comment>
+				</item-content>
+			</item>
+			
+			
+			<br><br><br><br>
+			<h3> 🧰 Мой навыки: </h3>
+
+			<item class="bordered" style="--color: 0,120,190;">
+				<item-number> <i> 1 </i> <j> 📐</j> </item-number>
+				<item-content>
+					<item-title> Задавать архитектуру образовательного процесса </item-title>
+					<item-comment>
+					</item-comment>
+				</item-content>
+			</item>
+			
+			<item class="bordered" style="--color: 0,120,190;">
+				<item-number> <i> 2 </i> <j> ✨ </j> </item-number>
+				<item-content>
+					<item-title> Общатся со студентами, узнавать о проблемах и пожеланиях </item-title>
+					<item-comment>
+					</item-comment>
+				</item-content>
+			</item>
+			
+			<item class="bordered" style="--color: 0,120,190;">
+				<item-number> <i> 3 </i> <j> 🚀 </j> </item-number>
+				<item-content>
+					<item-title> Создавать новые курсы с нуля </item-title>
+				</item-content>
+			</item>
+			
+			
+			<br><br><br><br>
+			<h3> 💼 Кейсы: </h3>
+
+			<item class="bordered" style="--color: 0,120,120;">
+				<item-number> <i> 1 </i> <j> 💼 </j> </item-number>
+				<item-content>
+					<item-title> Создан и проведён курс по программированию <br> "3Д графика на JavaScript", 2026 </item-title>
+					<item-comment>
+						 <li> Где: В лаборатории Инжевика, НГУ (Новосибирск) </li> 
+						 <li> Что сделано: Создан курс, подготовлены материалы, проведены первые занятия. </li> 
+						 <li> Для кого: 5-6 классы. </li> 
+					</item-comment>
+				</item-content>
+			</item>
+			
+			<item class="bordered" style="--color: 0,120,120;">
+				<item-number> <i> 2 </i> <j> 💼 </j> </item-number>
+				<item-content>
+					<item-title> Создание лабораторной работы "Свой ИИ сервер", 2026 </item-title>
+					<item-comment>
+						<li> Где: НГУ, Факультет Информационных Технологий (Новосибирск) </li> 
+						<li> Что сделано: придумана концепция, расписан план занятия, проведены первые уроки. </li> 
+						 <li> Для кого: студенты вуза. </li> 
+					</item-comment>
+				</item-content>
+			</item>
+			
+			
+			<item class="bordered" style="--color: 0,120,120;">
+				<item-number> <i> 3 </i> <j> 💼 </j> </item-number>
+				<item-content>
+					<item-title> Создан и проведён мастер-класс "Развитие навыков пубичных выступлений" </item-title>
+					<item-comment>
+						<li> Где: НГУ, клуб иностранных языков (Новосибирск) </li> 
+						<li> Что сделано: придумана концепция, проведён сам мастер-класс. </li> 
+						 <li> Для кого: студенты вуза. </li> 
+					</item-comment>
+				</item-content>
+			</item>
+			
+			
+		</main>
+	</content>
+</body>
+</html>
+<!--
+			<center class=""> 
+				Продюсер интеллектуальной среды.
+				Архитектор образовательного опыта.
+				Мастер-визионер (Создатель школы/системы)
+				Это Академический директор.
+			<center> 
+			<li> Выявлять ложные метрики </li>
+			<li> Видеть переусложнение и оптимизировать </li>
+			<li> Создавать архитектуру и привносить новые смыслы </li>
+			
+			Основные принципы:
+			- развитие потенциала личности
+			- холистический подход к обучению
+			- проектирование среды осознанного развития
+			- не влиять на личность и не пытаться стандартизировать,
+				или округлитьдо каких-то норм,
+				а усиливать её и помогать уникальному развитию
+			- знаю как научить думать
+			
+			
+			Кейс 1: Выявление проблем в НГУ
+			Задача: выявнить актуальные проблемы, предложить решение, 
+				повысить качество жизни и обучения студентов.
+				
+			Кейс 2: Экспериментальные курсы предпринимательства НГТУ
+			- Предоставлены печи и посуда для выпечки
+			- Предоставлены торговые стойки с авторской выпечкой и пирожными
+			- Закупка/рецепты/производстко/расчёт - на студентах
+			
+			Кейс 3: как создать свой бренд косметичек ручной работы с нуля? этапы, проблемы и реализация
+			
+			Кейс 4: РАЗРАБОТКА ИНТЕНСИВА «РАЗВИТИЕ НАВЫКОВ ПУБЛИЧНЫХ ВЫСТУПЛЕНИЙ»
+
+			Кейс 5: Создание лабораторных работ по установке локальной Нейросети в Коледже Информатики при НГУ (ВКИ НГУ)
+			
+			Кейс 6: Создание и проведение мастеркласса по "Продвинутой подаче информации" ДЛЯ 
+				профильных учителей Коледжа (ВКИ НГУ)
+				
+			Кейс 7: Создание спецкурса "Игровой 3D движок с нуля на JavaScript" НГУ, Фит.
+			
+			
+			<br><br><br><br>
+			Контактый телеграм: @WEBGL_1_2
+			
+			Проблемы студентов:
+			- финансово очень тяжело, особенно после того, как меня лишили какой-никакой стипендии из-за (!) незакрытой физкультуры на втором курсе
+
+
+			-->
